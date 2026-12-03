@@ -32,11 +32,15 @@
 </p>
 
 <div align="center">
-  <img width="800" alt="Tampilan Sela 1" src="https://github.com/user-attachments/assets/73798a40-975e-4a1d-8b33-7ed52f1e97ab" />
+  <img width="800" alt="Tampilan Sela 1" src="https://github.com/user-attachments/assets/c5a1501d-1211-4a9c-a979-c1c53f0e887a" />
   <br><br>
-  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/b4a11ed3-a6b7-485d-9d07-8c9b6393c189" />
+  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/cbae5116-b472-4033-8b35-c24ae4d0184a" />
   <br><br>
-  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/0e3fc84a-e5ca-4529-95c0-3a79819dc661"/>
+  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/d6247f45-7b06-494b-be22-5191ab5eeb88"/>
+    <br><br>
+  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/5bc1c70d-4309-4505-996b-bb9be33d2256"/>
+      <br><br>
+  <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/1504dbf0-15a8-44e7-be17-9b13c378fee2"/>
 </div>
 
 ###
