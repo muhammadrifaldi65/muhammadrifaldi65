@@ -41,6 +41,11 @@
   <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/5bc1c70d-4309-4505-996b-bb9be33d2256"/>
       <br><br>
   <img width="800" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/1504dbf0-15a8-44e7-be17-9b13c378fee2"/>
+        <br><br>
+<img width="300" alt="Tampilan Sela 1" src="https://github.com/user-attachments/assets/49e868f5-ef70-42c6-a329-64a1bc53333e"/>
+<br><br>
+<img width="300" alt="Tampilan Sela 2" src="https://github.com/user-attachments/assets/2b319b84-a736-4fe6-892f-4582ca30cef2"/>
+
 </div>
 
 ###
