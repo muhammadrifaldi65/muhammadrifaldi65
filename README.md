@@ -32,7 +32,7 @@
 </p>
 
 <div align="center">
-  <img width="800" alt="Tampilan Sela 1" src="https://github.com/user-attachments/assets/c5a1501d-1211-4a9c-a979-c1c53f0e887a" />
+  <img width="800" alt="Tampilan Sela 1" src="https://github.com/user-attachments/assets/0cb0b137-d5dd-4301-a70d-8728b0d30f0c" />
 </div>
 
 ###
