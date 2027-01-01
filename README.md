@@ -11,10 +11,6 @@
 
 ###
 
-<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWhmNHAwNDI4dW1kZWIyd2tjbG56eTI5YTJzY3g5aGYyNWUxM2x1aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Nii2FhtCqITxT6uHnE/giphy.gif"  />
-
-###
-
 <p align="left">"Just call my name I'll be there ."</p>
 
 ###
